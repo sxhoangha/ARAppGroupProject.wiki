@@ -1,0 +1,4 @@
+- Texture + graphic to existing prefabs.
+- Add a main character to the maze + control direction for the character.
+- Box collider to prefabs.
+- 
